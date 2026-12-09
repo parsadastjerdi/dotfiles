@@ -1,0 +1,11 @@
+# Themes to import into Rex from terminalcolors.com.
+#
+# Each line is a terminalcolors.com theme path: <name> or <name>/<variant>.
+# Browse available themes at https://terminalcolors.com/ghostty/
+#
+# Examples:
+#   catppuccin/mocha
+#   nord/default
+#   one/dark
+
+deus/default
