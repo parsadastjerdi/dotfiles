@@ -54,6 +54,7 @@ cask "aerospace"
 cask "anytype"
 cask "discord" # discord breaks if you run this script while it's already installed
 cask "godot"
+cask "ghostty"
 cask "hyperkey"
 cask "linear"
 cask "obsidian"
